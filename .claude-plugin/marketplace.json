@@ -1,0 +1,14 @@
+{
+  "name": "twin-panel",
+  "description": "Twin Panel: interview preparation built from the real job posting.",
+  "owner": {
+    "name": "Saurabh Nemade"
+  },
+  "plugins": [
+    {
+      "name": "twin-panel",
+      "source": "./",
+      "description": "Fit report, likely-question guide, study plan and a two-interviewer mock interview, built from a real job posting."
+    }
+  ]
+}

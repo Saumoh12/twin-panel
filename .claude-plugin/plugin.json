@@ -1,0 +1,24 @@
+{
+  "name": "twin-panel",
+  "displayName": "Twin Panel",
+  "version": "0.3.1",
+  "description": "Prepare for a real job with a panel built from it. Share a job posting in any form, with or without a resume, and get a fit report, a ranked guide to the likely questions, a study plan with verified resources, or a live two-interviewer mock interview with evidence-based scoring.",
+  "author": {
+    "name": "Saurabh Nemade",
+    "url": "https://github.com/Saumoh12"
+  },
+  "homepage": "https://github.com/Saumoh12/twin-panel#readme",
+  "repository": "https://github.com/Saumoh12/twin-panel",
+  "documentationUrl": "https://github.com/Saumoh12/twin-panel#readme",
+  "supportUrl": "https://github.com/Saumoh12/twin-panel/issues",
+  "privacyPolicyUrl": "https://github.com/Saumoh12/twin-panel#data-and-privacy",
+  "license": "MIT",
+  "keywords": [
+    "interview",
+    "mock-interview",
+    "interview-prep",
+    "job-search",
+    "career",
+    "resume"
+  ]
+}
