@@ -10,7 +10,7 @@ description: >
   each answer against a rubric with evidence, and ends with a per-requirement
   verdict and a practice plan.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Mock Interview (Twin Panel)
