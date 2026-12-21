@@ -1,6 +1,6 @@
 # Twin Panel
 
-Version 0.4.0
+Version 0.4.1
 
 **Prepare for a real job with a panel built from it.** Share a job posting, in any form, and your resume if you like. Twin Panel works out what the role really needs, checks it against your experience, researches the company, and then gives you what you ask for: a fit report, a guide to the likely questions, a study plan, or a live mock interview with two interviewers, a Technical Lead and a Hiring Manager.
 
