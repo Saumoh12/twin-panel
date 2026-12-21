@@ -10,7 +10,7 @@ description: >
   strong answer must show, and the candidate's best material, and offers it as a
   downloadable prep sheet.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Question Guide
