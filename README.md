@@ -107,6 +107,7 @@ Connecting Parallel Search makes it better at reading employers' career pages, r
 
 - Your resume stays in your own conversation. It is never sent to search tools or connectors; only job links, the hiring company's name, role titles, locations and study topics are. Names of past employers, clients or projects from your resume are never sent.
 - Searches through Parallel Search go to Parallel, under its [privacy policy](https://parallel.ai/privacy-policy) and [customer terms](https://parallel.ai/customer-terms). Searches through Indeed or Crunchbase go to those services, under your own account.
+- If you ask the learning plan to add study blocks to your calendar or reminders, only the study topics, dates and times go to your own calendar or reminders app.
 - Claude's own memory settings still apply to these chats. To keep a prep session out of memory, turn Memory off for that chat from the **+** menu before you start.
 - Twin Panel stores nothing itself. A prep sheet or study plan is saved as a document only if you ask, in your own account, and without your contact details.
 - It summarizes what it finds in its own words and links to the sources; it doesn't copy job postings or reviews.
