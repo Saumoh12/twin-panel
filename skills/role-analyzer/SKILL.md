@@ -9,7 +9,7 @@ description: >
   against it, predicts what a skeptical interviewer will probe, and builds a prep
   pack and an interview plan. It also works with no resume, in job-only mode.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Role Analyzer
