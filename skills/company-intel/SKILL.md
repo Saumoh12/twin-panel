@@ -11,7 +11,7 @@ description: >
   questions for the candidate to ask. It falls back to common patterns for the
   role when little is published.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Company Intel
