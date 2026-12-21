@@ -1,8 +1,8 @@
 {
   "name": "twin-panel",
   "displayName": "Twin Panel",
-  "version": "0.3.1",
-  "description": "Prepare for a real job with a panel built from it. Share a job posting in any form, with or without a resume, and get a fit report, a ranked guide to the likely questions, a study plan with verified resources, or a live two-interviewer mock interview with evidence-based scoring.",
+  "version": "0.4.0",
+  "description": "Interview prep built from a real job posting. Paste or upload the job description, or share the employer's careers link, with or without your resume, and get a fit report, a ranked question guide, a study plan with checked resources, or a two-interviewer mock interview scored on evidence. It reads only what it's allowed to, keeps your resume in your own chat and stores nothing.",
   "author": {
     "name": "Saurabh Nemade",
     "url": "https://github.com/Saumoh12"

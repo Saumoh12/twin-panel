@@ -21,6 +21,8 @@ When signals conflict, the stronger one wins: a "preferred" skill that also appe
 
 If the title and the signals disagree, trust the signals, and point out the mismatch: the interview will follow the work, not the title.
 
+If the posting gives conflicting figures, such as two different experience ranges or a title that doesn't match the description, show both, say which one the work supports, and never pick one silently.
+
 ## Find "the real job"
 
 Phrases often reveal the problem the team is hiring to solve. Always quote the phrase, and mark the conclusion as inferred.

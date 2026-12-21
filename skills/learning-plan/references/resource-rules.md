@@ -5,6 +5,7 @@
 - Find resources with web search during the session (Parallel Search's `web_search` if available, otherwise the built-in search).
 - Open each link before recommending it, and check that it loads and covers the exact topic.
 - If a link can't be checked, name the resource without a link. Never write a URL from memory.
+- If a site refuses the tool or needs a sign-in, don't retry another way: name the resource without a link.
 
 ## Free first, paid labelled
 

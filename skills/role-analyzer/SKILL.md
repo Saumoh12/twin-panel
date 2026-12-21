@@ -9,7 +9,7 @@ description: >
   against it, predicts what a skeptical interviewer will probe, and builds a prep
   pack and an interview plan. It also works with no resume, in job-only mode.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Role Analyzer
@@ -104,6 +104,7 @@ Offer the next step, and follow the matching skill:
 
 ## Data and privacy
 
-- Send only job links, company names, role titles and locations to search tools and connectors. Never send any resume content to them.
+- Send only job links, the hiring company's name, role titles and locations to search tools and connectors. Never send any resume content to them, including the names of past employers, clients or projects.
 - Turn what the tools return into analysis in your own words. Don't copy postings or other pages into the output; link to them instead.
 - Use the resume only within this conversation, and don't repeat contact details such as phone number, email or address. The plugin itself stores nothing.
+- Never use personal characteristics (age or date of birth, gender, marital status, family, religion, caste, nationality, disability, health, photos) in ratings, the skeptical read, the story bank or the plan. Judge the fit on skills and evidence only.
