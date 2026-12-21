@@ -11,7 +11,7 @@ description: >
   what they want, offers the twin-panel menu. The other twin-panel skills use it
   when they have no cards yet.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Intake
