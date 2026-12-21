@@ -10,7 +10,7 @@ description: >
   exercise, a "done when" check and verified resources (free first, paid
   labelled).
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Learning Plan
