@@ -1,7 +1,6 @@
 {
   "name": "twin-panel",
   "displayName": "Twin Panel",
-  "icon": "./.claude-plugin/icon.png",
   "version": "0.4.1",
   "description": "Interview prep built from a real job posting. Paste or upload the job description, or share the employer's careers link, with or without your resume, and get a fit report, a ranked question guide, a study plan with checked resources, or a two-interviewer mock interview scored on evidence. It reads only what it's allowed to, keeps your resume in your own chat and stores nothing.",
   "author": {

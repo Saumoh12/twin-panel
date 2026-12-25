@@ -67,7 +67,7 @@ Once Twin Panel is on your Claude account, it works in these apps:
 | Cowork in the desktop app | Yes |
 | Claude Code | Yes. Type a forward slash to see Twin Panel's skills |
 
-On Team and Enterprise accounts, your organization's Owner decides which plugins members can add.
+On Team and Enterprise accounts, your organization's Owner decides which plugins are available.
 
 ## How Twin Panel reads job pages
 
@@ -82,7 +82,7 @@ Twin Panel reads only what it's allowed to read:
 
 Twin Panel works without any connector: it uses Claude's built-in web search, so keep web search turned on.
 
-Connecting Parallel Search makes it better at reading employers' career pages, researching companies and finding learning resources. It's free, needs no account, and you connect it only once, from the plugin's **Connectors** tab on the Plugins page. In Claude Code it connects by itself and asks once before its first use. It follows the same rules above: it never opens job boards or review sites. If you've already added Parallel Search from Claude's connector directory, you can skip connecting it here; connecting both gives Claude duplicate search tools.
+With Parallel Search connected, Twin Panel is better at reading employers' career pages, researching companies and finding learning resources. Parallel Search is free and needs no account. It follows the same rules above: it never opens job boards or review sites. One connection is enough; a second copy only gives Claude duplicate search tools.
 
 | Connector | Needed? | What it adds |
 |---|---|---|
