@@ -9,15 +9,11 @@ desktop.ini
 *.swp
 *.log
 
-# Secrets: Twin Panel needs no keys, so none should ever be committed
-.env
-.env.*
-
 # Personal test material: resumes and job descriptions used for testing
 test-inputs/
 *.pdf
 *.docx
 
-# Built packages (users install from the repo, not from these)
+# Built packages
 *.plugin
 *.zip

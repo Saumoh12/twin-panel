@@ -13,7 +13,7 @@ Twin Panel reads only what it's allowed to read, keeps your resume inside your o
 | **Intake** | Reads the job and your background in whatever form they arrive: a link to the employer's careers page, pasted text, a PDF or Word file, a screenshot, or just "Data Analyst at Swiggy". No resume? It offers a 3-question quick profile, or works from the job alone. If you don't say what you want, it offers the menu below |
 | **Fit report** (role analyzer) | Decodes what the role really needs (weighted requirements, the real level, the problems the team is hiring to solve), weighs your evidence against it, predicts what a skeptical interviewer will press on, and builds a prep pack: a story bank, an honest plan for each gap, and questions to ask the panel |
 | **Company intel** | Researches the company's priorities, recent news, tech stack, and the interview process and question themes candidates report. Cross-checks the sources, rates its confidence, and turns the findings into interview angles. Falls back to common patterns for the role when little is published |
-| **Question guide** | 15 to 20 likely questions grouped by round, starting with the top 10 to prepare. Each shows why it's asked, how likely it is and why, what a strong answer must show, and your best material for it. Saves as a downloadable prep sheet |
+| **Question guide** | 15 to 20 likely questions grouped by round, starting with the top 10 to prepare. Each shows why it's asked, how likely it is and why, what a strong answer must show, and your best material for it. Can be saved as a prep sheet |
 | **Learning plan** | Ranks the topics that matter most for this role and for you, fits them into the time you have, and gives each a practice exercise, a "done when" check and verified resources: free first, paid ones labelled |
 | **Mock interview** | Runs the panel one question at a time. Every question is anchored to a requirement, to your experience or a gap, and to the company. The panel probes with follow-ups, scores each answer against a rubric quoting your own words, and ends with a verdict per requirement and a practice plan |
 
@@ -53,32 +53,19 @@ Start a chat in Claude and say something like:
 - "My interview is in 10 days. What should I study?"
 - "Data Analyst at Swiggy, Bangalore. Help me prepare."
 
-To start a skill directly, type **/** in the message box and pick a Twin Panel skill.
+To start a skill directly, type a forward slash in the message box and pick a Twin Panel skill.
 
 During the interview, type **hint** (practice mode only), **skip**, **pause** or **end interview** at any time.
 
-## Install
-
-Add Twin Panel from claude.ai or the Claude desktop app. Once it's on your account, it also works in the Claude mobile apps and in Claude Code.
-
-**From GitHub:** on the Plugins page, select **Add**, then **Add marketplace**, and paste `https://github.com/Saumoh12/twin-panel`. Then install Twin Panel from it.
-
-**From a zip:** on this repository's page, select **Code**, then **Download ZIP**. On the Plugins page, select **Add**, then **Upload plugin**, and choose the zip.
-
-**In Claude Code:**
-
-```
-claude plugin marketplace add Saumoh12/twin-panel
-claude plugin install twin-panel@twin-panel
-```
-
 ## Where it works
+
+Once Twin Panel is on your Claude account, it works in these apps:
 
 | App | Works? |
 |---|---|
-| Claude chat on the web, in the desktop app and in the mobile apps | Yes. Add it from the web or the desktop app; it then appears on your phone too |
+| Claude chat on the web, in the desktop app and in the mobile apps | Yes |
 | Cowork in the desktop app | Yes |
-| Claude Code | Yes, with slash commands such as `/twin-panel:mock-interview` and `/twin-panel:question-guide` |
+| Claude Code | Yes. Type a forward slash to see Twin Panel's skills |
 
 On Team and Enterprise accounts, your organization's Owner decides which plugins members can add.
 
@@ -119,6 +106,13 @@ Connecting Parallel Search makes it better at reading employers' career pages, r
 - Twin Panel can point out common signs of a job scam, such as a fee, a request for ID documents before an interview, or contact only by WhatsApp. It can't verify that a job or employer is genuine. Check the role on the company's own careers site before you share documents or pay anything. Decisions about applying, sharing information or paying are yours.
 - Practice scores and verdicts come from the practice session, not the real interview, and don't predict its result.
 - Company research comes from public sources and may be incomplete or out of date. Each brief links its sources so you can check them.
+
+## Help
+
+- **A job link can't be read:** paste the job description instead, or share it as a PDF or a screenshot.
+- **A skill doesn't start by itself:** type a forward slash in the message box and pick the skill you want.
+- **The company research looks thin:** check that web search is turned on, or connect Parallel Search (see Connectors).
+- **Anything else, including a security concern:** open an issue at [github.com/Saumoh12/twin-panel/issues](https://github.com/Saumoh12/twin-panel/issues). Issues are public, so leave out your resume and other personal details.
 
 ## Acknowledgements
 

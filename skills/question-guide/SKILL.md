@@ -7,8 +7,8 @@ description: >
   question bank for this role", "prep sheet for this interview", or "I don't want
   a mock interview, just the questions". It builds a guide of likely questions
   grouped by round, each with why it's asked, how likely it is and why, what a
-  strong answer must show, and the candidate's best material, and offers it as a
-  downloadable prep sheet.
+  strong answer must show, and the candidate's best material, and offers to save it as
+  a prep sheet.
 metadata:
   version: "0.4.1"
 ---
@@ -64,7 +64,7 @@ Lead with the **working from** line from intake, then:
 
 ## 6. Offer the prep sheet
 
-Offer to save the guide as a downloadable prep sheet the user can print or keep. Create it only if the user says yes, with the document tool the session offers, such as a doc, a Word file or a PDF, and leave out contact details. Say that it's saved in their own account. If there is no document tool, give the whole guide as one clean Markdown block to copy.
+Offer to save the guide as a prep sheet the user can print or keep. Create it only if the user says yes, with the document tool the session offers, such as a doc, a Word file or a PDF, and leave out contact details. Say that it's saved in their own account. If there is no document tool, give the whole guide as one clean Markdown block to copy.
 
 Then offer the next step: a mock interview on the top questions, or a learning plan for the ones the candidate can't answer yet.
 
